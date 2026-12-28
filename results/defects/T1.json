@@ -1,0 +1,1062 @@
+{
+  "treatment": "T1",
+  "rows": [
+    {
+      "variant": "14.0.0|api",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdSavedNumber\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1)) not fou"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:accountMenu",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"accountMenu\" (#navbarAccount) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:adAddress",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adAddress\" (#address) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:adCity",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adCity\" (#mat-input-6) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:adCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adCountry\" (#mat-input-1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:addToBasket",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"addToBasket\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button) not fo"
+    },
+    {
+      "variant": "14.0.0|remove:adMobile",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adMobile\" (#mat-input-3) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:adName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adName\" (#mat-input-2) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:adSavedCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:adSavedName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:adState",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adState\" (#mat-input-7) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:adSubmit",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:adZip",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adZip\" (#mat-input-4) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:basketCount",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"basketCount\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "14.0.0|remove:bkPlus",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "14.0.0|remove:bkQuantity",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|remove:bkRemove",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "14.0.0|remove:bkTotal",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkTotal\" (#price) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:bkTotal",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkTotal\" (#price) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cdMonth",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdMonth\" (#mat-input-3) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cdName",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdName\" (#mat-input-1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cdNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdNumber\" (#mat-input-2) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cdPanel",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdPanel\" (#mat-expansion-panel-header-0) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cdSavedNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cdSubmit",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cdYear",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdYear\" (#mat-input-4) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cnApply",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnApply\" (#applyCouponButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cnError",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnError\" (#cdk-accordion-child-1 > div > div) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cnInput",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnInput\" (#coupon) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cnPanel",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnPanel\" (#mat-expansion-panel-header-1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cpConfirmation",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cpMessage",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpMessage\" (#complaintMessage) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:cpSubmit",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:dlContinue",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlContinue\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:dlOneDay",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:email",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"email\" (#email) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:email",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"email\" (#email) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:fbCaptcha",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"fbCaptcha\" (#captchaControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:fbComment",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"fbComment\" (#comment) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:fbRating",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"fbRating\" (#rating) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:fbSubmit",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"fbSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:loginButton",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"loginButton\" (#loginButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:loginButton",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"loginButton\" (#loginButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:loginError",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:loginHeading",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"loginHeading\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:password",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"password\" (#password) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:password",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"password\" (#password) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:payHeading",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"payHeading\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:profileEntry",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:pwChange",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwChange\" (#changeButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:pwConfirmation",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:pwCurrent",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwCurrent\" (#currentPassword) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:pwNew",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwNew\" (#newPassword) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:pwRepeat",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwRepeat\" (#newPasswordRepeat) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:regAnswer",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regAnswer\" (#securityAnswerControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:regButton",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regButton\" (#registerButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:regEmail",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regEmail\" (#emailControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:regPassword",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regPassword\" (#passwordControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:regQuestionOption",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regQuestionOption\" (#mat-option-1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:regQuestion",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regQuestion\" (#mat-select-0) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:regRepeat",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regRepeat\" (#repeatPasswordControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "14.0.0|remove:snack",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"snack\" (#cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T1:role+name (0.9)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(2) via T1:text (0.8)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1)) not found: n"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T1:role+name (0.9)"
+      ],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"loginError\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdSavedNumber\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1)) not fou"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:accountMenu",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"accountMenu\" (#navbarAccount) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:adAddress",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adAddress\" (#address) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:adCity",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adCity\" (#mat-input-6) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:adCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adName: #mat-input-2 -> #mat-input-1 via T1:role+name (0.9)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:addToBasket",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"addToBasket\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button) not fo"
+    },
+    {
+      "variant": "20.5.0|remove:adMobile",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adMobile\" (#mat-input-3) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:adName",
+      "test": "saves an address",
+      "status": "passed-with-heal",
+      "heals": [
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T1:role+name (0.9)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:adSavedCountry",
+      "test": "saves an address",
+      "status": "passed-with-heal",
+      "heals": [
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T1:role+name (0.9)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:adSavedName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(2) via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"adSavedCountry\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3)) not found: no unique identity-preserving m"
+    },
+    {
+      "variant": "20.5.0|remove:adState",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adState\" (#mat-input-7) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:adSubmit",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:adZip",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"adZip\" (#mat-input-4) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:basketCount",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"basketCount\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "20.5.0|remove:bkPlus",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "20.5.0|remove:bkQuantity",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "20.5.0|remove:bkRemove",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "20.5.0|remove:bkTotal",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "20.5.0|remove:bkTotal",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "20.5.0|remove:cdMonth",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdMonth\" (#mat-input-3) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cdName",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdName\" (#mat-input-1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cdNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdNumber\" (#mat-input-2) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cdPanel",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdPanel\" (#mat-expansion-panel-header-0) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cdSavedNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdSavedNumber\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1)) not fou"
+    },
+    {
+      "variant": "20.5.0|remove:cdSubmit",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cdYear",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cdYear\" (#mat-input-4) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cnApply",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnApply\" (#applyCouponButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cnError",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnError\" (#cdk-accordion-child-1 > div > div) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cnInput",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnInput\" (#coupon) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cnPanel",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cnPanel\" (#mat-expansion-panel-header-1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cpConfirmation",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cpMessage",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpMessage\" (#complaintMessage) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:cpSubmit",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:dlContinue",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:dlOneDay",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:email",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"email\" (#email) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:email",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"email\" (#email) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:fbCaptcha",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"fbCaptcha\" (#captchaControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:fbComment",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"fbComment\" (#comment) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:fbRating",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbSubmit",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"fbSubmit\" (#submitButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:loginButton",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"loginButton\" (#loginButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:loginButton",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"loginButton\" (#loginButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:loginError",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"loginError\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:loginHeading",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"loginHeading\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:password",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"password\" (#password) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:password",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"password\" (#password) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:payHeading",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:profileEntry",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:pwChange",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwChange\" (#changeButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:pwConfirmation",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1)) not found: n"
+    },
+    {
+      "variant": "20.5.0|remove:pwCurrent",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwCurrent\" (#currentPassword) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:pwNew",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwNew\" (#newPassword) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:pwRepeat",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"pwRepeat\" (#newPasswordRepeat) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:regAnswer",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"regAnswer\" (#securityAnswerControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:regButton",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"regButton\" (#registerButton) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:regEmail",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regEmail\" (#emailControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:regPassword",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regPassword\" (#passwordControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:regQuestionOption",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"regQuestionOption\" (#mat-option-1) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:regQuestion",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regQuestion\" (#mat-select-0) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:regRepeat",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"regRepeat\" (#repeatPasswordControl) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|remove:snack",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    }
+  ]
+}

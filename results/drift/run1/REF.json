@@ -1,0 +1,551 @@
+{
+  "treatment": "REF",
+  "rows": [
+    {
+      "variant": "14.0.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    }
+  ]
+}

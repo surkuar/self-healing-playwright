@@ -1,0 +1,1037 @@
+{
+  "treatment": "REF",
+  "rows": [
+    {
+      "variant": "14.0.0|api",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:accountMenu",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adAddress",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adCity",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:addToBasket",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adMobile",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adSavedCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adSavedName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adState",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adSubmit",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adZip",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:basketCount",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:bkPlus",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:bkQuantity",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|remove:bkRemove",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:bkTotal",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:bkTotal",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdMonth",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdName",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdPanel",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdSavedNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdSubmit",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdYear",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cnApply",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cnError",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cnInput",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cnPanel",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cpConfirmation",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cpMessage",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cpSubmit",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:dlContinue",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:dlOneDay",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:email",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:email",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbCaptcha",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbComment",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbRating",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbSubmit",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:loginButton",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:loginButton",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:loginError",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:loginHeading",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:password",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:password",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:payHeading",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:profileEntry",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:pwChange",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:pwConfirmation",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:pwCurrent",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:pwNew",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:pwRepeat",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regAnswer",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regButton",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regEmail",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regPassword",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regQuestionOption",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regQuestion",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regRepeat",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:snack",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:accountMenu",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adAddress",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adCity",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:addToBasket",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adMobile",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adSavedCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adSavedName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adState",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adSubmit",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adZip",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:basketCount",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:bkPlus",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:bkQuantity",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|remove:bkRemove",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:bkTotal",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:bkTotal",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdMonth",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdName",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdPanel",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdSavedNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdSubmit",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdYear",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cnApply",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cnError",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cnInput",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cnPanel",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cpConfirmation",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cpMessage",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cpSubmit",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:dlContinue",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:dlOneDay",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:email",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:email",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbCaptcha",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbComment",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbRating",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbSubmit",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:loginButton",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:loginButton",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:loginError",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:loginHeading",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:password",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:password",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:payHeading",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:profileEntry",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:pwChange",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:pwConfirmation",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:pwCurrent",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:pwNew",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:pwRepeat",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regAnswer",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regButton",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regEmail",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regPassword",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regQuestionOption",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regQuestion",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regRepeat",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:snack",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.waitFor: Timeout 4000ms exceeded."
+    }
+  ]
+}

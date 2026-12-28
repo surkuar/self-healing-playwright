@@ -1,0 +1,11 @@
+# The seven OWASP Juice Shop releases the experiment runs against, one per port.
+# Loopback only: Juice Shop is deliberately insecure and must not be exposed to a network.
+# restart: v14.0.0 can crash on a request with a missing login token, and must come back.
+services:
+  v14.0.0: { image: "bkimminich/juice-shop:v14.0.0", ports: ["127.0.0.1:4101:3000"], restart: unless-stopped }
+  v15.3.0: { image: "bkimminich/juice-shop:v15.3.0", ports: ["127.0.0.1:4102:3000"], restart: unless-stopped }
+  v16.0.1: { image: "bkimminich/juice-shop:v16.0.1", ports: ["127.0.0.1:4103:3000"], restart: unless-stopped }
+  v17.3.0: { image: "bkimminich/juice-shop:v17.3.0", ports: ["127.0.0.1:4104:3000"], restart: unless-stopped }
+  v18.0.0: { image: "bkimminich/juice-shop:v18.0.0", ports: ["127.0.0.1:4105:3000"], restart: unless-stopped }
+  v19.2.1: { image: "bkimminich/juice-shop:v19.2.1", ports: ["127.0.0.1:4106:3000"], restart: unless-stopped }
+  v20.5.0: { image: "bkimminich/juice-shop:v20.5.0", ports: ["127.0.0.1:4107:3000"], restart: unless-stopped }

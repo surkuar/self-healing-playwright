@@ -1,0 +1,22 @@
+{
+  "tests/juice-shop.spec.ts": {
+    "sha256": "8e82c86de4394aaef93892192e0925a406e0c0fc9b3ce5fdd048352d61780d39",
+    "assertions": [
+      "logs in :: expect(await app.el('profileEntry')).toContainText(email)",
+      "rejects a wrong password :: expect(await app.el('loginError')).toContainText('Invalid email or password.')",
+      "registers a customer :: expect(await app.el('loginHeading')).toHaveText('Login')",
+      "sends customer feedback :: expect(await app.el('snack')).toContainText('Thank you for your feedback')",
+      "files a complaint :: expect(await app.el('cpConfirmation')).toContainText('Customer support will get in touch with you soon')",
+      "saves an address :: expect(await app.el('adSavedName')).toHaveText('Pat Tester')",
+      "saves an address :: expect(await app.el('adSavedCountry')).toHaveText('Norway')",
+      "changes the password :: expect(await app.el('pwConfirmation')).toContainText('Your password was successfully changed')",
+      "adds a product to the basket :: expect(await app.el('basketCount')).toHaveText('1')",
+      "increases the quantity :: expect(await app.el('bkQuantity')).toHaveText('3')",
+      "increases the quantity :: expect(await app.el('bkTotal')).toContainText('5.97')",
+      "removes an item :: expect(await app.el('bkTotal')).toContainText(/Total Price: 0(\\.00)?¤/)",
+      "chooses a delivery speed :: expect(await app.el('payHeading')).toHaveText('My Payment Options')",
+      "saves a payment card :: expect(await app.el('cdSavedNumber')).toHaveText('************1234')",
+      "rejects an invalid coupon :: expect(await app.el('cnError')).toContainText('Invalid coupon')"
+    ]
+  }
+}

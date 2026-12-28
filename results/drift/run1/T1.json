@@ -1,0 +1,626 @@
+{
+  "treatment": "T1",
+  "rows": [
+    {
+      "variant": "14.0.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "sends customer feedback",
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "sends customer feedback",
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"basketCount\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "changes the password",
+      "status": "passed-with-heal",
+      "heals": [
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > div > mat-card > div > div:nth-of-type(1) via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "registers a customer",
+      "status": "passed-with-heal",
+      "heals": [
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed-with-heal",
+      "heals": [
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"basketCount\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "changes the password",
+      "status": "passed-with-heal",
+      "heals": [
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > div > mat-card > div > div:nth-of-type(1) via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "registers a customer",
+      "status": "passed-with-heal",
+      "heals": [
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed-with-heal",
+      "heals": [
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"basketCount\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "changes the password",
+      "status": "passed-with-heal",
+      "heals": [
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > section > mat-card > p:nth-of-type(1) via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "registers a customer",
+      "status": "passed-with-heal",
+      "heals": [
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "rejects a wrong password",
+      "status": "passed-with-heal",
+      "heals": [
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T1:role+name (0.9)"
+      ],
+      "error": "Error: [T1] \"basketCount\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "changes the password",
+      "status": "passed-with-heal",
+      "heals": [
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > main > mat-card > p via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: no unique identity-p"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "registers a customer",
+      "status": "passed-with-heal",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T1:role+name (0.9)",
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > h1 via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed-with-heal",
+      "heals": [
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > p via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: no unique identity-preserving mat"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "saves a payment card",
+      "status": "passed-with-heal",
+      "heals": [
+        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > div > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "saves an address",
+      "status": "passed-with-heal",
+      "heals": [
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T1:role+name (0.9)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T1:role+name (0.9)"
+      ]
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    }
+  ]
+}

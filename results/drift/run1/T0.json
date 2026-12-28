@@ -1,0 +1,598 @@
+{
+  "treatment": "T0",
+  "rows": [
+    {
+      "variant": "14.0.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"dlOneDay\" (#mat-radio-40-input) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"dlOneDay\" (#mat-radio-40-input) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "sends customer feedback",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"addToBasket\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button) not fo"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"pwConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1)) not found: h"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"dlOneDay\" (#mat-radio-40-input) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: healing disabled (T0"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"loginHeading\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"loginError\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "17.3.0|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"addToBasket\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button) not fo"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"pwConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1)) not found: h"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"dlOneDay\" (#mat-radio-40-input) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: healing disabled (T0"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"loginHeading\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"loginError\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "18.0.0|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"addToBasket\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button) not fo"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"pwConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1)) not found: h"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"dlOneDay\" (#mat-radio-40-input) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: healing disabled (T0"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"loginHeading\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"loginError\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "19.2.1|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"addToBasket\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button) not fo"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"pwConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1)) not found: h"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"dlOneDay\" (#mat-radio-40-input) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"cpConfirmation\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: healing disabled (T0"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"regQuestion\" (#mat-select-0) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"loginError\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"cdSavedNumber\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1)) not fou"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"adSavedName\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1)) not found: healing disabled (T0)"
+    },
+    {
+      "variant": "20.5.0|none",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    }
+  ]
+}

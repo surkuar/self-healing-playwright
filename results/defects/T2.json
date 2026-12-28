@@ -1,0 +1,1322 @@
+{
+  "treatment": "T2",
+  "rows": [
+    {
+      "variant": "14.0.0|api",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "chooses a delivery speed",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> #mat-expansion-panel-header-0 via T2:similarity (0.094)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|api",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:accountMenu",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "accountMenu: #navbarAccount -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) via T2:similarity (0.459)",
+        "profileEntry: #mat-menu-panel-0 > div > button:nth-of-type(1) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(3) via T2:similarity (0.271)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:adAddress",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adAddress: #address -> #mat-input-6 via T2:similarity (0.239)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adCity",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adCity: #mat-input-6 -> #mat-input-7 via T2:similarity (0.521)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adCountry: #mat-input-1 -> #mat-input-2 via T2:similarity (0.521)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:addToBasket",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) via T2:similarity (0.478)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:adMobile",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adMobile: #mat-input-3 -> #mat-input-4 via T2:similarity (0.41)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adName: #mat-input-2 -> #mat-input-1 via T2:similarity (0.519)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:adSavedCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:adSavedName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:adState",
+      "test": "saves an address",
+      "status": "passed-with-heal",
+      "heals": [
+        "adState: #mat-input-7 -> #mat-input-6 via T2:similarity (0.519)"
+      ]
+    },
+    {
+      "variant": "14.0.0|remove:adSubmit",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adSubmit: #submitButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-address-create > div > mat-card > div:nth-of-type(2) > button via T2:similarity (0.299)",
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > div > button via T2:similarity (0.102)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:adZip",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adZip: #mat-input-4 -> #mat-input-2 via T2:similarity (0.505)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:basketCount",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(2) via T2:similarity (0.519)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:bkPlus",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [
+        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button via T2:similarity (0.99)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:bkQuantity",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "14.0.0|remove:bkRemove",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [
+        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) via T2:similarity (0.893)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:bkTotal",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [
+        "bkTotal: #price -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div via T2:similarity (0.429)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:bkTotal",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [
+        "bkTotal: #price -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div via T2:similarity (0.381)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cdMonth",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdMonth: #mat-input-3 -> #mat-input-4 via T2:similarity (0.475)"
+      ],
+      "error": "TimeoutError: locator.selectOption: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdName",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdName: #mat-input-1 -> #mat-input-2 via T2:similarity (0.408)"
+      ],
+      "error": "Error: locator.fill: Error: Cannot type text into input[type=number]"
+    },
+    {
+      "variant": "14.0.0|remove:cdNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdNumber: #mat-input-2 -> #mat-input-1 via T2:similarity (0.409)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cdPanel",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdPanel: #mat-expansion-panel-header-0 -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.152)",
+        "cdName: #mat-input-1 -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile:nth-of-type(1) > div > mat-card > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) via T2:similarity (0.057)"
+      ],
+      "error": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]"
+    },
+    {
+      "variant": "14.0.0|remove:cdSavedNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cdSubmit",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdSubmit: #submitButton -> #navbarAccount via T2:similarity (0.283)",
+        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> #mat-expansion-panel-header-0 via T2:similarity (0.094)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cdYear",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdYear: #mat-input-4 -> #mat-input-3 via T2:similarity (0.543)"
+      ],
+      "error": "TimeoutError: locator.selectOption: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cnApply",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnApply: #applyCouponButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > div:nth-of-type(1) > div > div:nth-of-type(3) > button via T2:similarity (0.409)",
+        "cnError: #cdk-accordion-child-1 > div > div -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-order-summary > mat-card > div:nth-of-type(2) > mat-card > div:nth-of-type(1) via T2:similarity (0.296)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cnError",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnError: #cdk-accordion-child-1 > div > div -> #cdk-accordion-child-1 via T2:similarity (0.417)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cnInput",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnInput: #coupon -> #mat-form-field-label-11 > span via T2:similarity (0.166)"
+      ],
+      "error": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]"
+    },
+    {
+      "variant": "14.0.0|remove:cnPanel",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnPanel: #mat-expansion-panel-header-1 -> #mat-expansion-panel-header-0 via T2:similarity (0.464)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cpConfirmation",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:cpMessage",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [
+        "cpMessage: #complaintMessage -> #mat-input-1 via T2:similarity (0.291)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:cpSubmit",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [
+        "cpSubmit: #submitButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.297)",
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile:nth-of-type(1) > div > mat-card > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) via T2:similarity (0.345)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:dlContinue",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [
+        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button via T2:similarity (0.429)"
+      ],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:dlOneDay",
+      "test": "chooses a delivery speed",
+      "status": "passed-with-heal",
+      "heals": [
+        "dlOneDay: #mat-radio-40-input -> #mat-radio-41-input via T2:similarity (0.757)"
+      ]
+    },
+    {
+      "variant": "14.0.0|remove:email",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "email: #email -> #password via T2:similarity (0.496)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:email",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "email: #email -> #password via T2:similarity (0.496)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbCaptcha",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "fbCaptcha: #captchaControl -> #mat-input-1 via T2:similarity (0.53)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbComment",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "fbComment: #comment -> #mat-input-1 via T2:similarity (0.271)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbRating",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "fbRating: #rating -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) via T2:similarity (0.161)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:fbSubmit",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "fbSubmit: #submitButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.297)",
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile:nth-of-type(5) > div > mat-card > div:nth-of-type(2) > button > span:nth-of-type(1) > span via T2:similarity (0.368)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:loginButton",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "loginButton: #loginButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.273)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:loginButton",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "loginButton: #loginButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.273)",
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(1) > div:nth-of-type(1) via T2:similarity (0.348)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:loginError",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:loginHeading",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> #loginButton via T2:similarity (0.307)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:password",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "password: #password -> #email via T2:similarity (0.446)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:password",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "password: #password -> #email via T2:similarity (0.446)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:payHeading",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [
+        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> #mat-expansion-panel-header-2 via T2:similarity (0.262)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:profileEntry",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:pwChange",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwChange: #changeButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.293)",
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile:nth-of-type(1) > div > mat-card > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) via T2:similarity (0.325)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:pwConfirmation",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "14.0.0|remove:pwCurrent",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwCurrent: #currentPassword -> #newPassword via T2:similarity (0.619)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:pwNew",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwNew: #newPassword -> #newPasswordRepeat via T2:similarity (0.689)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:pwRepeat",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwRepeat: #newPasswordRepeat -> #newPassword via T2:similarity (0.687)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regAnswer",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regAnswer: #securityAnswerControl -> #emailControl via T2:similarity (0.496)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regButton",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regButton: #registerButton -> body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.293)"
+      ],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regEmail",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regEmail: #emailControl -> #securityAnswerControl via T2:similarity (0.496)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regPassword",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regPassword: #passwordControl -> #repeatPasswordControl via T2:similarity (0.659)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regQuestionOption",
+      "test": "registers a customer",
+      "status": "passed-with-heal",
+      "heals": [
+        "regQuestionOption: #mat-option-1 -> #mat-option-4 via T2:similarity (0.572)"
+      ]
+    },
+    {
+      "variant": "14.0.0|remove:regQuestion",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityAnswerControl via T2:similarity (0.162)",
+        "regQuestionOption: #mat-option-1 -> #registration-form > div:nth-of-type(1) > mat-form-field:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.073)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:regRepeat",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regRepeat: #repeatPasswordControl -> #passwordControl via T2:similarity (0.656)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "14.0.0|remove:snack",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > div > button > span:nth-of-type(2) via T2:similarity (0.553)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T2:similarity (0.761)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(2) via T2:similarity (0.906)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> #password-form > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.417)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "chooses a delivery speed",
+      "status": "passed-with-heal",
+      "heals": [
+        "dlOneDay: #mat-radio-40-input -> #mat-radio-43-input via T2:similarity (0.623)",
+        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T2:similarity (0.928)",
+        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T2:similarity (0.986)"
+      ]
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> #complaint-form > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.391)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [
+        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) via T2:similarity (0.864)",
+        "bkQuantity: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span via T2:similarity (0.932)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)"
+      ],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> #login-form > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.395)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [
+        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button via T2:similarity (0.844)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > div > app-payment-method > div > h1 via T2:similarity (0.071)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|api",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:accountMenu",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "accountMenu: #navbarAccount -> #navbarLanguageButton via T2:similarity (0.367)",
+        "profileEntry: #mat-menu-panel-0 > div > button:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product:nth-of-type(1) > mat-card > article > footer > button via T2:similarity (0.269)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:adAddress",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adAddress: #address -> #mat-input-4 via T2:similarity (0.221)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adCity",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adCity: #mat-input-6 -> #mat-input-4 via T2:similarity (0.472)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adCountry",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adName: #mat-input-2 -> #mat-input-1 via T2:similarity (0.647)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:addToBasket",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) via T2:similarity (0.431)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(2) via T2:similarity (0.906)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:adMobile",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adMobile: #mat-input-3 -> #mat-input-2 via T2:similarity (0.372)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:adName",
+      "test": "saves an address",
+      "status": "passed-with-heal",
+      "heals": [
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T2:similarity (0.67)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T2:similarity (0.683)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:adSavedCountry",
+      "test": "saves an address",
+      "status": "passed-with-heal",
+      "heals": [
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T2:similarity (0.67)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T2:similarity (0.652)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:adSavedName",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(2) via T2:similarity (0.661)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T2:similarity (0.334)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:adState",
+      "test": "saves an address",
+      "status": "passed-with-heal",
+      "heals": [
+        "adState: #mat-input-7 -> #mat-input-6 via T2:similarity (0.486)",
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T2:similarity (0.653)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T2:similarity (0.668)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:adSubmit",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adSubmit: #submitButton -> #address-form > div > button via T2:similarity (0.28)",
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div > button > span:nth-of-type(4) via T2:similarity (0.096)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:adZip",
+      "test": "saves an address",
+      "status": "failed",
+      "heals": [
+        "adZip: #mat-input-4 -> #mat-input-2 via T2:similarity (0.469)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:basketCount",
+      "test": "adds a product to the basket",
+      "status": "failed",
+      "heals": [
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T2:similarity (0.761)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(1) via T2:similarity (0.506)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:bkPlus",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [
+        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button via T2:similarity (0.855)",
+        "bkQuantity: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span via T2:similarity (0.557)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:bkQuantity",
+      "test": "increases the quantity",
+      "status": "passed-with-heal",
+      "heals": [
+        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) via T2:similarity (0.864)",
+        "bkQuantity: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span via T2:similarity (0.557)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:bkRemove",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [
+        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> #searchQuery > div > button via T2:similarity (0.788)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:bkTotal",
+      "test": "increases the quantity",
+      "status": "failed",
+      "heals": [
+        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) via T2:similarity (0.864)",
+        "bkQuantity: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span via T2:similarity (0.557)",
+        "bkTotal: #price -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > div via T2:similarity (0.402)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:bkTotal",
+      "test": "removes an item",
+      "status": "failed",
+      "heals": [
+        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button via T2:similarity (0.844)",
+        "bkTotal: #price -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > div via T2:similarity (0.384)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:cdMonth",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdMonth: #mat-input-3 -> #mat-input-4 via T2:similarity (0.424)"
+      ],
+      "error": "TimeoutError: locator.selectOption: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdName",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdName: #mat-input-1 -> #searchQuery > div > input via T2:similarity (0.389)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdNumber: #mat-input-2 -> #mat-input-1 via T2:similarity (0.378)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cdPanel",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdPanel: #mat-expansion-panel-header-0 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.142)",
+        "cdName: #mat-input-1 -> #searchQuery > div > input via T2:similarity (0.389)",
+        "cdNumber: #mat-input-2 -> #searchQuery > div > input via T2:similarity (0.278)",
+        "cdMonth: #mat-input-3 -> #mat-select-0 via T2:similarity (0.134)"
+      ],
+      "error": "Error: locator.selectOption: Error: Element is not a <select> element"
+    },
+    {
+      "variant": "20.5.0|remove:cdSavedNumber",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > div > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(3) via T2:similarity (0.5)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:cdSubmit",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdSubmit: #submitButton -> #navbarAccount via T2:similarity (0.269)",
+        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > div > app-payment-method > div > h1 via T2:similarity (0.071)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:cdYear",
+      "test": "saves a payment card",
+      "status": "failed",
+      "heals": [
+        "cdYear: #mat-input-4 -> #mat-input-3 via T2:similarity (0.484)"
+      ],
+      "error": "TimeoutError: locator.selectOption: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cnApply",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnApply: #applyCouponButton -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > div > div > div:nth-of-type(3) > button via T2:similarity (0.389)",
+        "cnError: #cdk-accordion-child-1 > div > div -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-order-summary > mat-card > div > div:nth-of-type(2) > mat-card > div > div:nth-of-type(2) via T2:similarity (0.319)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:cnError",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnError: #cdk-accordion-child-1 > div > div -> #cdk-accordion-child-1 > div > mat-form-field > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.38)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:cnInput",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnInput: #coupon -> #searchQuery > div > input via T2:similarity (0.389)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cnPanel",
+      "test": "rejects an invalid coupon",
+      "status": "failed",
+      "heals": [
+        "cnPanel: #mat-expansion-panel-header-1 -> #mat-expansion-panel-header-0 via T2:similarity (0.466)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cpConfirmation",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> #complaint-form > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.391)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:cpMessage",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [
+        "cpMessage: #complaintMessage -> #mat-input-1 via T2:similarity (0.267)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:cpSubmit",
+      "test": "files a complaint",
+      "status": "failed",
+      "heals": [
+        "cpSubmit: #submitButton -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.282)",
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product:nth-of-type(1) > mat-card > article > section > div:nth-of-type(2) > div via T2:similarity (0.311)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:dlContinue",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [
+        "dlOneDay: #mat-radio-40-input -> #mat-radio-43-input via T2:similarity (0.623)",
+        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button via T2:similarity (0.419)"
+      ],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:dlOneDay",
+      "test": "chooses a delivery speed",
+      "status": "passed-with-heal",
+      "heals": [
+        "dlOneDay: #mat-radio-40-input -> #mat-radio-44-input via T2:similarity (0.609)",
+        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T2:similarity (0.928)",
+        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T2:similarity (0.986)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:email",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "email: #email -> #password via T2:similarity (0.457)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:email",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "email: #email -> #password via T2:similarity (0.457)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbCaptcha",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "fbCaptcha: #captchaControl -> #mat-input-1 via T2:similarity (0.49)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbComment",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "fbComment: #comment -> #mat-input-1 via T2:similarity (0.247)"
+      ],
+      "error": "TimeoutError: locator.fill: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbRating",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:fbSubmit",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [
+        "fbSubmit: #submitButton -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(2) via T2:similarity (0.282)",
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1) via T2:similarity (0.36)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:loginButton",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "loginButton: #loginButton -> #loginButtonPasskey via T2:similarity (0.395)"
+      ],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:loginButton",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "loginButton: #loginButton -> #loginButtonPasskey via T2:similarity (0.395)",
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> #login-form > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.395)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:loginError",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> #login-form > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) via T2:similarity (0.402)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:loginHeading",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)",
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> #loginButton via T2:similarity (0.306)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:password",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [
+        "password: #password -> #email via T2:similarity (0.416)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:password",
+      "test": "rejects a wrong password",
+      "status": "failed",
+      "heals": [
+        "password: #password -> #email via T2:similarity (0.416)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:payHeading",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [
+        "dlOneDay: #mat-radio-40-input -> #mat-radio-43-input via T2:similarity (0.623)",
+        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T2:similarity (0.928)",
+        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> #mat-expansion-panel-header-2 via T2:similarity (0.262)"
+      ],
+      "error": "Error: expect(locator).toHaveText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:profileEntry",
+      "test": "logs in",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:pwChange",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwChange: #changeButton -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) via T2:similarity (0.286)",
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> #price via T2:similarity (0.335)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:pwConfirmation",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> #password-form > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) via T2:similarity (0.428)"
+      ],
+      "error": "Error: expect(locator).toContainText(expected) failed"
+    },
+    {
+      "variant": "20.5.0|remove:pwCurrent",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwCurrent: #currentPassword -> #newPasswordRepeat via T2:similarity (0.542)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:pwNew",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwNew: #newPassword -> #newPasswordRepeat via T2:similarity (0.57)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:pwRepeat",
+      "test": "changes the password",
+      "status": "failed",
+      "heals": [
+        "pwRepeat: #newPasswordRepeat -> #newPassword via T2:similarity (0.577)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regAnswer",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)",
+        "regAnswer: #securityAnswerControl -> #emailControl via T2:similarity (0.452)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regButton",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)",
+        "regButton: #registerButton -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) via T2:similarity (0.286)"
+      ],
+      "error": "TimeoutError: page.waitForURL: Timeout 8000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regEmail",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regEmail: #emailControl -> #securityAnswerControl via T2:similarity (0.452)",
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regPassword",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regPassword: #passwordControl -> #repeatPasswordControl via T2:similarity (0.545)",
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.488)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regQuestionOption",
+      "test": "registers a customer",
+      "status": "passed-with-heal",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)",
+        "regQuestionOption: #mat-option-1 -> #mat-option-4 via T2:similarity (0.478)",
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > h1 via T2:similarity (0.932)"
+      ]
+    },
+    {
+      "variant": "20.5.0|remove:regQuestion",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regQuestion: #mat-select-0 -> #registration-form > div:nth-of-type(1) > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) via T2:similarity (0.157)",
+        "regQuestionOption: #mat-option-1 -> #registration-form > div:nth-of-type(1) > mat-form-field:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) via T2:similarity (0.078)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:regRepeat",
+      "test": "registers a customer",
+      "status": "failed",
+      "heals": [
+        "regRepeat: #repeatPasswordControl -> #passwordControl via T2:similarity (0.561)",
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)"
+      ],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    },
+    {
+      "variant": "20.5.0|remove:snack",
+      "test": "sends customer feedback",
+      "status": "failed",
+      "heals": [],
+      "error": "TimeoutError: locator.click: Timeout 4000ms exceeded."
+    }
+  ]
+}

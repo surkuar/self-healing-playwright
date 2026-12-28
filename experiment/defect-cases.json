@@ -1,0 +1,742 @@
+[
+ {
+  "release": "14.0.0",
+  "test": "logs in",
+  "defect": "remove:email"
+ },
+ {
+  "release": "14.0.0",
+  "test": "logs in",
+  "defect": "remove:password"
+ },
+ {
+  "release": "14.0.0",
+  "test": "logs in",
+  "defect": "remove:loginButton"
+ },
+ {
+  "release": "14.0.0",
+  "test": "logs in",
+  "defect": "remove:accountMenu"
+ },
+ {
+  "release": "14.0.0",
+  "test": "logs in",
+  "defect": "remove:profileEntry"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:email"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:password"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:loginButton"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:loginError"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:regEmail"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:regPassword"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:regRepeat"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:regQuestion"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:regQuestionOption"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:regAnswer"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:regButton"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "remove:loginHeading"
+ },
+ {
+  "release": "14.0.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbComment"
+ },
+ {
+  "release": "14.0.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbRating"
+ },
+ {
+  "release": "14.0.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbCaptcha"
+ },
+ {
+  "release": "14.0.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbSubmit"
+ },
+ {
+  "release": "14.0.0",
+  "test": "sends customer feedback",
+  "defect": "remove:snack"
+ },
+ {
+  "release": "14.0.0",
+  "test": "files a complaint",
+  "defect": "remove:cpMessage"
+ },
+ {
+  "release": "14.0.0",
+  "test": "files a complaint",
+  "defect": "remove:cpSubmit"
+ },
+ {
+  "release": "14.0.0",
+  "test": "files a complaint",
+  "defect": "remove:cpConfirmation"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adCountry"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adName"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adMobile"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adZip"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adAddress"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adCity"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adState"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adSubmit"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adSavedName"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "remove:adSavedCountry"
+ },
+ {
+  "release": "14.0.0",
+  "test": "changes the password",
+  "defect": "remove:pwCurrent"
+ },
+ {
+  "release": "14.0.0",
+  "test": "changes the password",
+  "defect": "remove:pwNew"
+ },
+ {
+  "release": "14.0.0",
+  "test": "changes the password",
+  "defect": "remove:pwRepeat"
+ },
+ {
+  "release": "14.0.0",
+  "test": "changes the password",
+  "defect": "remove:pwChange"
+ },
+ {
+  "release": "14.0.0",
+  "test": "changes the password",
+  "defect": "remove:pwConfirmation"
+ },
+ {
+  "release": "14.0.0",
+  "test": "adds a product to the basket",
+  "defect": "remove:addToBasket"
+ },
+ {
+  "release": "14.0.0",
+  "test": "adds a product to the basket",
+  "defect": "remove:basketCount"
+ },
+ {
+  "release": "14.0.0",
+  "test": "increases the quantity",
+  "defect": "remove:bkPlus"
+ },
+ {
+  "release": "14.0.0",
+  "test": "increases the quantity",
+  "defect": "remove:bkQuantity"
+ },
+ {
+  "release": "14.0.0",
+  "test": "increases the quantity",
+  "defect": "remove:bkTotal"
+ },
+ {
+  "release": "14.0.0",
+  "test": "removes an item",
+  "defect": "remove:bkRemove"
+ },
+ {
+  "release": "14.0.0",
+  "test": "removes an item",
+  "defect": "remove:bkTotal"
+ },
+ {
+  "release": "14.0.0",
+  "test": "chooses a delivery speed",
+  "defect": "remove:dlOneDay"
+ },
+ {
+  "release": "14.0.0",
+  "test": "chooses a delivery speed",
+  "defect": "remove:dlContinue"
+ },
+ {
+  "release": "14.0.0",
+  "test": "chooses a delivery speed",
+  "defect": "remove:payHeading"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdPanel"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdName"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdNumber"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdMonth"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdYear"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdSubmit"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdSavedNumber"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnPanel"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnInput"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnApply"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnError"
+ },
+ {
+  "release": "14.0.0",
+  "test": "logs in",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects a wrong password",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "registers a customer",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "sends customer feedback",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "files a complaint",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves an address",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "changes the password",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "adds a product to the basket",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "increases the quantity",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "removes an item",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "chooses a delivery speed",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "saves a payment card",
+  "defect": "api"
+ },
+ {
+  "release": "14.0.0",
+  "test": "rejects an invalid coupon",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "logs in",
+  "defect": "remove:email"
+ },
+ {
+  "release": "20.5.0",
+  "test": "logs in",
+  "defect": "remove:password"
+ },
+ {
+  "release": "20.5.0",
+  "test": "logs in",
+  "defect": "remove:loginButton"
+ },
+ {
+  "release": "20.5.0",
+  "test": "logs in",
+  "defect": "remove:accountMenu"
+ },
+ {
+  "release": "20.5.0",
+  "test": "logs in",
+  "defect": "remove:profileEntry"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:email"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:password"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:loginButton"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects a wrong password",
+  "defect": "remove:loginError"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:regEmail"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:regPassword"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:regRepeat"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:regQuestion"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:regQuestionOption"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:regAnswer"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:regButton"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "remove:loginHeading"
+ },
+ {
+  "release": "20.5.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbComment"
+ },
+ {
+  "release": "20.5.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbRating"
+ },
+ {
+  "release": "20.5.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbCaptcha"
+ },
+ {
+  "release": "20.5.0",
+  "test": "sends customer feedback",
+  "defect": "remove:fbSubmit"
+ },
+ {
+  "release": "20.5.0",
+  "test": "sends customer feedback",
+  "defect": "remove:snack"
+ },
+ {
+  "release": "20.5.0",
+  "test": "files a complaint",
+  "defect": "remove:cpMessage"
+ },
+ {
+  "release": "20.5.0",
+  "test": "files a complaint",
+  "defect": "remove:cpSubmit"
+ },
+ {
+  "release": "20.5.0",
+  "test": "files a complaint",
+  "defect": "remove:cpConfirmation"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adCountry"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adName"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adMobile"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adZip"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adAddress"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adCity"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adState"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adSubmit"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adSavedName"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "remove:adSavedCountry"
+ },
+ {
+  "release": "20.5.0",
+  "test": "changes the password",
+  "defect": "remove:pwCurrent"
+ },
+ {
+  "release": "20.5.0",
+  "test": "changes the password",
+  "defect": "remove:pwNew"
+ },
+ {
+  "release": "20.5.0",
+  "test": "changes the password",
+  "defect": "remove:pwRepeat"
+ },
+ {
+  "release": "20.5.0",
+  "test": "changes the password",
+  "defect": "remove:pwChange"
+ },
+ {
+  "release": "20.5.0",
+  "test": "changes the password",
+  "defect": "remove:pwConfirmation"
+ },
+ {
+  "release": "20.5.0",
+  "test": "adds a product to the basket",
+  "defect": "remove:addToBasket"
+ },
+ {
+  "release": "20.5.0",
+  "test": "adds a product to the basket",
+  "defect": "remove:basketCount"
+ },
+ {
+  "release": "20.5.0",
+  "test": "increases the quantity",
+  "defect": "remove:bkPlus"
+ },
+ {
+  "release": "20.5.0",
+  "test": "increases the quantity",
+  "defect": "remove:bkQuantity"
+ },
+ {
+  "release": "20.5.0",
+  "test": "increases the quantity",
+  "defect": "remove:bkTotal"
+ },
+ {
+  "release": "20.5.0",
+  "test": "removes an item",
+  "defect": "remove:bkRemove"
+ },
+ {
+  "release": "20.5.0",
+  "test": "removes an item",
+  "defect": "remove:bkTotal"
+ },
+ {
+  "release": "20.5.0",
+  "test": "chooses a delivery speed",
+  "defect": "remove:dlOneDay"
+ },
+ {
+  "release": "20.5.0",
+  "test": "chooses a delivery speed",
+  "defect": "remove:dlContinue"
+ },
+ {
+  "release": "20.5.0",
+  "test": "chooses a delivery speed",
+  "defect": "remove:payHeading"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdPanel"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdName"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdNumber"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdMonth"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdYear"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdSubmit"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "remove:cdSavedNumber"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnPanel"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnInput"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnApply"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects an invalid coupon",
+  "defect": "remove:cnError"
+ },
+ {
+  "release": "20.5.0",
+  "test": "logs in",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects a wrong password",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "registers a customer",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "sends customer feedback",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "files a complaint",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves an address",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "changes the password",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "adds a product to the basket",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "increases the quantity",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "removes an item",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "chooses a delivery speed",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "saves a payment card",
+  "defect": "api"
+ },
+ {
+  "release": "20.5.0",
+  "test": "rejects an invalid coupon",
+  "defect": "api"
+ }
+]
