@@ -53,7 +53,7 @@ jobs:
       - run: pipx run zizmor==1.33.1 --offline .github/
 
   # CodeQL and dependency review are free on public repositories only,
-  # so these two jobs start running when the repository is made public.
+  # so these two jobs are skipped if the repository is ever made private.
   codeql:
     name: CodeQL
     if: ${{ !github.event.repository.private }}

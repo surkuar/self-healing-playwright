@@ -16,7 +16,7 @@ Last updated: December 28, 2026.
 | Later releases | v15.3.0, v16.0.1, v17.3.0, v18.0.0, v19.2.1, v20.5.0 |
 | App changes made by us | None to its source. Defects are injected in the browser while a test runs. |
 
-Our runs used the packaged Linux builds from the project's GitHub releases page. `docker-compose.yml` uses the project's own Docker images of the same versions. We confirmed that all seven images exist but have not run the experiment on them.
+Our runs used the packaged Linux builds from the project's GitHub releases page. `docker-compose.yml` uses the project's own Docker images of the same versions. CI runs the 13 tests with known-good locators on those images, and all 91 runs pass. The published healing results come from the packaged builds.
 
 Every release runs on its own port:
 
@@ -150,7 +150,7 @@ Two workflows run on every pull request and on every push to `main`.
 | CI | TypeScript types, ESLint, the assertion lock, result tables that match the raw data, and all 91 control runs on the seven releases |
 | Security | gitleaks over the full history, `npm audit` for high-severity issues, npm package signatures, and zizmor on the workflow files. It also runs every Monday. |
 
-CodeQL and dependency review are set up but skipped while the repository is private, because GitHub offers them free only on public repositories. Dependabot proposes npm and GitHub Actions updates each week. It leaves the Juice Shop images alone, since the experiment depends on those exact releases, and `docker-compose.yml` pins them by digest.
+CodeQL scans the code on every pull request and push. Dependency review checks each pull request for vulnerable packages, and needs the dependency graph turned on in the repository settings. Dependabot proposes npm and GitHub Actions updates each week. It leaves the Juice Shop images alone, since the experiment depends on those exact releases, and `docker-compose.yml` pins them by digest.
 
 Run the first four checks locally with `npm run typecheck`, `npm run lint`, `npm run check:assertions` and `npm run score`.
 
