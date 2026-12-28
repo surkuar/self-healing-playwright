@@ -1,3 +1,4 @@
+import { solveCaptcha } from '../src/captcha';
 import { API, expect, test } from '../src/fixtures';
 
 const P = (url: RegExp, method = 'POST') => ({ url, method });
@@ -56,7 +57,7 @@ test('sends customer feedback', async ({ app, page }) => {
   await (await app.el('fbComment')).fill('Great juice');
   await (await app.el('fbRating')).press('ArrowRight');
   const sum = await page.locator('#captcha').innerText();
-  await (await app.el('fbCaptcha')).fill(String(eval(sum)));
+  await (await app.el('fbCaptcha')).fill(String(solveCaptcha(sum)));
   await (await app.el('fbSubmit')).click();
   await expect(await app.el('snack')).toContainText('Thank you for your feedback');
 });

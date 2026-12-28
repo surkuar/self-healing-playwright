@@ -1,2 +1,4 @@
 node_modules/
 test-results/
+results/reference/
+results/last-run.json

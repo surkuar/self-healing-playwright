@@ -2,10 +2,10 @@
 # Loopback only: Juice Shop is deliberately insecure and must not be exposed to a network.
 # restart: v14.0.0 can crash on a request with a missing login token, and must come back.
 services:
-  v14.0.0: { image: "bkimminich/juice-shop:v14.0.0", ports: ["127.0.0.1:4101:3000"], restart: unless-stopped }
-  v15.3.0: { image: "bkimminich/juice-shop:v15.3.0", ports: ["127.0.0.1:4102:3000"], restart: unless-stopped }
-  v16.0.1: { image: "bkimminich/juice-shop:v16.0.1", ports: ["127.0.0.1:4103:3000"], restart: unless-stopped }
-  v17.3.0: { image: "bkimminich/juice-shop:v17.3.0", ports: ["127.0.0.1:4104:3000"], restart: unless-stopped }
-  v18.0.0: { image: "bkimminich/juice-shop:v18.0.0", ports: ["127.0.0.1:4105:3000"], restart: unless-stopped }
-  v19.2.1: { image: "bkimminich/juice-shop:v19.2.1", ports: ["127.0.0.1:4106:3000"], restart: unless-stopped }
-  v20.5.0: { image: "bkimminich/juice-shop:v20.5.0", ports: ["127.0.0.1:4107:3000"], restart: unless-stopped }
+  v14.0.0: { image: "bkimminich/juice-shop:v14.0.0@sha256:8caa9fb7c809193fc64b07d9e323f3a78b9ab7dd430fefd6940d451e0c2aba2c", ports: ["127.0.0.1:4101:3000"], restart: unless-stopped }
+  v15.3.0: { image: "bkimminich/juice-shop:v15.3.0@sha256:f0751a37405756c0690d872592b6d9243ba788c23589c9feea05106d831d92e3", ports: ["127.0.0.1:4102:3000"], restart: unless-stopped }
+  v16.0.1: { image: "bkimminich/juice-shop:v16.0.1@sha256:4c032eda17e2ea3c4ee389629849bebac741cd720190a4a0252d5bc1f6b85a29", ports: ["127.0.0.1:4103:3000"], restart: unless-stopped }
+  v17.3.0: { image: "bkimminich/juice-shop:v17.3.0@sha256:123acb31ed8bb05ebb06934a29be83d4e11a46cae937b9ed2bf2bda29d98130a", ports: ["127.0.0.1:4104:3000"], restart: unless-stopped }
+  v18.0.0: { image: "bkimminich/juice-shop:v18.0.0@sha256:491566e56179a3c81697a35e2b5adede6fa4445db511c15bf4c637c1e9c19c6b", ports: ["127.0.0.1:4105:3000"], restart: unless-stopped }
+  v19.2.1: { image: "bkimminich/juice-shop:v19.2.1@sha256:b3450d951d98b607805b21a4b9b4da7451b334c804ad93a79fcee490b3a7c5ad", ports: ["127.0.0.1:4106:3000"], restart: unless-stopped }
+  v20.5.0: { image: "bkimminich/juice-shop:v20.5.0@sha256:c9fee339f833aafdcd7da115c9b99409f2766de5e2882f0267838efafbfedd09", ports: ["127.0.0.1:4107:3000"], restart: unless-stopped }
