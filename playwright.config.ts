@@ -1,10 +1,11 @@
+import { readFileSync } from 'node:fs';
 import { defineConfig } from '@playwright/test';
 import type { Options } from './src/fixtures';
 export const RELEASES = ['14.0.0', '15.3.0', '16.0.1', '17.3.0', '18.0.0', '19.2.1', '20.5.0'];
 const pick = (process.env.RELEASES ?? RELEASES.join(',')).split(',');
 /** DEFECTS: "none" (default), or a JSON file listing {release, test, defect} cases. */
 const cases: Array<{ release: string; test: string; defect: string }> =
-  process.env.CASES ? require(process.env.CASES) : [];
+  process.env.CASES ? JSON.parse(readFileSync(process.env.CASES, 'utf8')) : [];
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const by = new Map<string, string[]>();
 for (const c of cases) if (pick.includes(c.release)) by.set(`${c.release}|${c.defect}`, [...(by.get(`${c.release}|${c.defect}`) ?? []), c.test]);

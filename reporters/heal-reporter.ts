@@ -14,13 +14,15 @@ export default class HealReporter implements Reporter {
   onTestEnd(test: TestCase, result: TestResult) {
     const anns = [...test.annotations, ...((result as any).annotations ?? [])];
     const heals = anns.filter((a) => a.type === 'heal').map((a) => a.description ?? '');
+    // eslint-disable-next-line no-control-regex -- strips terminal colors from the message
+    const plain = (m: string) => m.split('\n')[0].replace(/\u001b\[[0-9;]*m/g, '').slice(0, 240);
     const passed = result.status === 'passed';
     this.rows.push({
       variant: test.parent.project()?.name ?? '',
       test: test.title,
       status: passed ? (heals.length ? 'passed-with-heal' : 'passed') : 'failed',
       heals: [...new Set(heals)],
-      error: passed ? undefined : (result.error?.message ?? '').split('\n')[0].replace(/\u001b\[[0-9;]*m/g, '').slice(0, 240),
+      error: passed ? undefined : plain(result.error?.message ?? ''),
     });
   }
 

@@ -16,7 +16,7 @@ Last updated: December 28, 2026.
 | Later releases | v15.3.0, v16.0.1, v17.3.0, v18.0.0, v19.2.1, v20.5.0 |
 | App changes made by us | None to its source. Defects are injected in the browser while a test runs. |
 
-Our runs used the packaged Linux builds from the project's GitHub releases page. `docker-compose.yml` uses the project's own Docker images of the same versions. We confirmed that all seven images exist but have not run the experiment on them.
+Our runs used the packaged Linux builds from the project's GitHub releases page. `docker-compose.yml` uses the project's own Docker images of the same versions. CI runs the 13 tests with known-good locators on those images, and all 91 runs pass. The published healing results come from the packaged builds.
 
 Every release runs on its own port:
 
@@ -42,7 +42,7 @@ cd self-healing-playwright
 npm install
 npx playwright install chromium
 npm run apps:up
-npm run check
+npm run apps:wait
 npm run reference
 npm run drift
 npm run defects
@@ -50,7 +50,7 @@ npm run score
 npm run apps:down
 ```
 
-`npm run check` prints one line per release. Wait until all seven say `ok`, which can take a minute after `apps:up`.
+`npm run apps:wait` waits up to five minutes for all seven releases to answer. `npm run check` prints their status at any time.
 
 `npm run reference` runs all 13 tests on all seven releases with known-good locators. All 91 runs must pass before the other results mean anything.
 
@@ -141,6 +141,19 @@ The wording of the assertion mattered as well. Under T2, 62 defects were caught 
 
 On v14.0.0 itself, the feedback test failed in 2 of 3 repeats without healing, because the recorded path to the confirmation message is unstable.
 
+## Checks on GitHub
+
+Two workflows run on every pull request and on every push to `main`.
+
+| Workflow | What must pass |
+| --- | --- |
+| CI | TypeScript types, ESLint, the assertion lock, result tables that match the raw data, and all 91 control runs on the seven releases |
+| Security | gitleaks over the full history, `npm audit` for high-severity issues, npm package signatures, and zizmor on the workflow files. It also runs every Monday. |
+
+CodeQL scans the code on every pull request and push. Dependency review checks each pull request for vulnerable packages, and needs the dependency graph turned on in the repository settings. Dependabot proposes npm and GitHub Actions updates each week. It leaves the Juice Shop images alone, since the experiment depends on those exact releases, and `docker-compose.yml` pins them by digest.
+
+Run the first four checks locally with `npm run typecheck`, `npm run lint`, `npm run check:assertions` and `npm run score`.
+
 ## Limits
 
 - The v14.0.0 server crashed once during our runs. We discarded the affected v14.0.0 results and ran them again. `npm run score` now refuses files recorded while an app was down, and Docker restarts the app.
@@ -169,5 +182,6 @@ On v14.0.0 itself, the feedback test failed in 2 of 3 repeats without healing, b
 
 ## Change log
 
+- December 28, 2026: added CI and security checks. The feedback test now solves the CAPTCHA with a small parser in place of `eval`. The published results came from the earlier version.
 - December 28, 2026: moved to the `self-healing-playwright` GitHub repository and added `package-lock.json`.
 - December 28, 2026: first version, with 3 drift repeats and 148 injected defects.
