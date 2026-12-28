@@ -180,8 +180,13 @@ Run the first four checks locally with `npm run typecheck`, `npm run lint`, `npm
 | `results/elements.csv` | One row per element lookup, with the HTML that came back |
 | `results/drift/`, `results/defects/` | Raw run files and heal logs |
 
+## License
+
+MIT, see `LICENSE`. OWASP Juice Shop is a separate project with its own MIT license.
+
 ## Change log
 
+- December 28, 2026: added the MIT license.
 - December 28, 2026: added CI and security checks. The feedback test now solves the CAPTCHA with a small parser in place of `eval`. The published results came from the earlier version.
 - December 28, 2026: moved to the `self-healing-playwright` GitHub repository and added `package-lock.json`.
 - December 28, 2026: first version, with 3 drift repeats and 148 injected defects.
