@@ -11,7 +11,7 @@ const by = new Map<string, string[]>();
 for (const c of cases) if (pick.includes(c.release)) by.set(`${c.release}|${c.defect}`, [...(by.get(`${c.release}|${c.defect}`) ?? []), c.test]);
 const use = (release: string, defect: string) => ({ release, defect, port: 4101 + RELEASES.indexOf(release) });
 export default defineConfig<Options>({
-  testDir: './tests', fullyParallel: true, workers: process.env.RECORD === '1' ? 1 : Number(process.env.WORKERS ?? 4), retries: 0, timeout: 45_000,
+  testDir: './tests', fullyParallel: true, workers: process.env.RECORD === '1' ? 1 : Number(process.env.WORKERS ?? 4), retries: 0, timeout: process.env.ANTHROPIC_API_KEY ? 240_000 : 45_000,
   expect: { timeout: 3_000 },
   reporter: [['./reporters/heal-reporter.ts']],
   use: { actionTimeout: 4_000, navigationTimeout: 8_000, viewport: { width: 1280, height: 900 }, trace: 'off' },
