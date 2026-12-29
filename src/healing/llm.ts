@@ -1,3 +1,5 @@
+import { appendFileSync } from 'node:fs';
+import Anthropic from '@anthropic-ai/sdk';
 import type { Fingerprint } from './types';
 import { redact } from './redact';
 import { textSim } from './similarity';
@@ -11,7 +13,8 @@ export interface LlmProposal {
 
 /**
  * T3 locator proposal.
- *  - With ANTHROPIC_API_KEY set: calls the Claude Messages API (model from HEAL_LLM_MODEL).
+ *  - With ANTHROPIC_API_KEY set: calls the Claude Messages API (model from HEAL_LLM_MODEL,
+ *    effort from HEAL_LLM_EFFORT).
  *  - Without a key: a deterministic offline stand-in ("mock-llm") that matches on the
  *    human-meaningful fields an LLM would read (role, label, text, type, neighbours),
  *    ignoring IDs and pixel positions. Results produced with the mock are labelled as such.
@@ -47,8 +50,11 @@ function mockLlm(t: Fingerprint, cs: Fingerprint[]): LlmProposal {
   return { index: best.index, confidence: Number(best.score.toFixed(3)), reason: 'closest by role/label/text', model: 'mock-llm' };
 }
 
+let client: Anthropic | undefined;
+
 async function callClaude(t: Fingerprint, cs: Fingerprint[]): Promise<LlmProposal> {
   const model = process.env.HEAL_LLM_MODEL ?? 'claude-sonnet-5-5';
+  const effort = (process.env.HEAL_LLM_EFFORT ?? 'low') as 'low' | 'medium' | 'high';
   const slim = (f: Fingerprint) => ({ tag: f.tag, role: f.role, name: f.accName, text: f.text, type: f.type,
     placeholder: f.placeholder, classes: f.classes, near: f.neighbor });
   const prompt = [
@@ -60,18 +66,23 @@ async function callClaude(t: Fingerprint, cs: Fingerprint[]): Promise<LlmProposa
     ...cs.map((c, i) => `${i}: ${JSON.stringify(slim(c))}`),
   ].join('\n');
 
-  const res = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: {
-      'content-type': 'application/json',
-      'x-api-key': process.env.ANTHROPIC_API_KEY as string,
-      'anthropic-version': '2023-06-01',
-    },
-    body: JSON.stringify({ model, max_tokens: 200, temperature: 0, messages: [{ role: 'user', content: prompt }] }),
-  });
-  if (!res.ok) throw new Error(`LLM call failed: HTTP ${res.status}`);
-  const body: any = await res.json();
-  const text: string = body?.content?.[0]?.text ?? '';
+  client ??= new Anthropic({ maxRetries: 5, timeout: 60_000 });
+  let res: Anthropic.Message;
+  try {
+    res = await client.messages.create({
+      model, max_tokens: 4000, output_config: { effort }, messages: [{ role: 'user', content: prompt }],
+    });
+  } catch (e) {
+    // The scorer looks for LLM_ERROR: a failed call must never be counted as "defect caught".
+    throw new Error(`LLM_ERROR: ${e instanceof Anthropic.APIError ? `HTTP ${e.status ?? 'n/a'} ` : ''}${String((e as Error).message).slice(0, 200)}`, { cause: e });
+  }
+  if (process.env.LLM_LOG) {
+    appendFileSync(process.env.LLM_LOG, JSON.stringify({ ts: new Date().toISOString(), model: res.model, effort, stop: res.stop_reason,
+      input: res.usage.input_tokens, output: res.usage.output_tokens }) + '\n');
+  }
+  if (res.stop_reason === 'refusal') return { index: null, confidence: 0, reason: 'model refused', model };
+  if (res.stop_reason !== 'end_turn') throw new Error(`LLM_ERROR: reply stopped early (${res.stop_reason})`);
+  const text = res.content.map((b) => (b.type === 'text' ? b.text : '')).join('');
   const json = text.match(/\{[\s\S]*\}/)?.[0];
   let parsed: any;
   try { parsed = JSON.parse(json ?? ''); } catch { return { index: null, confidence: 0, reason: 'unparseable reply', model }; }

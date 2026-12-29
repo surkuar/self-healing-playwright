@@ -30,7 +30,7 @@ Every release runs on its own port:
 | v19.2.1 | http://127.0.0.1:4106 |
 | v20.5.0 | http://127.0.0.1:4107 |
 
-The healing code in `src/healing/` is an unmodified copy from Suresh's `selfheal-lab` pilot.
+The healing code in `src/healing/` comes from Suresh's `selfheal-lab` pilot. Only the call to Claude in `llm.ts` has changed since the published results.
 
 ## Run it locally
 
@@ -73,7 +73,23 @@ Keep Juice Shop on your own machine. It is insecure on purpose, and `docker-comp
 
 ### Use a real LLM
 
-Our runs had no API key, so T3 and the last step of T4 used the pilot's rule-based stand-in (`mock-llm`). To call Claude, set `ANTHROPIC_API_KEY`, and `HEAL_LLM_MODEL` to a current model, before `npm run drift` or `npm run defects`. We have not tested that path here. The healing code has no Gemini or OpenAI client.
+The published results had no API key, so T3 and the last step of T4 used the pilot's rule-based stand-in (`mock-llm`). With `ANTHROPIC_API_KEY` set, both call Claude. The client has been tested against a local fake server, not yet against the real API. The healing code has no Gemini or OpenAI client.
+
+In PowerShell, this asks for the key without showing it and keeps it only in that window:
+
+```
+$env:ANTHROPIC_API_KEY = [Net.NetworkCredential]::new('', (Read-Host "API key" -AsSecureString)).Password
+npm run llm:check
+```
+
+`npm run llm:check` makes one small paid call and stops with the error if the key or the model name is wrong. Then run `npm run drift`, `npm run defects` and `npm run score` in the same window.
+
+| Variable | Meaning | Default |
+| --- | --- | --- |
+| `HEAL_LLM_MODEL` | Claude model | `claude-sonnet-5-5` |
+| `HEAL_LLM_EFFORT` | How much the model thinks: `low`, `medium` or `high` | `low` |
+
+Each call's token counts go to `llm-*.jsonl` beside the raw results. If a call to Claude fails, `npm run score` refuses to score that file, because a failed call would look like a caught defect. Never put the key in a file in this repository.
 
 ## Test data
 
@@ -188,5 +204,6 @@ MIT, see `LICENSE`. OWASP Juice Shop is a separate project with its own MIT lice
 
 - December 28, 2026: added the MIT license.
 - December 28, 2026: added CI and security checks. The feedback test now solves the CAPTCHA with a small parser in place of `eval`. The published results came from the earlier version.
+- December 29, 2026: fixed the call to Claude, which current models rejected. It now uses the Anthropic SDK. Added `npm run llm:check`, token logs and a scoring check for failed calls. The published results are unchanged.
 - December 28, 2026: moved to the `self-healing-playwright` GitHub repository and added `package-lock.json`.
 - December 28, 2026: first version, with 3 drift repeats and 148 injected defects.
