@@ -76,9 +76,10 @@
     {
       "variant": "14.0.0|none",
       "test": "sends customer feedback",
-      "status": "failed",
-      "heals": [],
-      "error": "Error: expect(locator).toContainText(expected) failed"
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T3:llm(claude-haiku-5-5) (0.95)"
+      ]
     },
     {
       "variant": "15.3.0|none",
@@ -97,7 +98,7 @@
       "test": "chooses a delivery speed",
       "status": "passed-with-heal",
       "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-42-input via T3:llm(mock-llm) (1)"
+        "dlOneDay: #mat-radio-40-input -> #mat-radio-42-input via T3:llm(claude-haiku-5-5) (0.35)"
       ]
     },
     {
@@ -157,9 +158,10 @@
     {
       "variant": "15.3.0|none",
       "test": "sends customer feedback",
-      "status": "failed",
-      "heals": [],
-      "error": "Error: expect(locator).toContainText(expected) failed"
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T3:llm(claude-haiku-5-5) (0.95)"
+      ]
     },
     {
       "variant": "16.0.1|none",
@@ -176,10 +178,9 @@
     {
       "variant": "16.0.1|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-42-input via T3:llm(mock-llm) (1)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T3] \"dlOneDay\" (#mat-radio-40-input) not found: LLM declined: Three identical mat-radio-input elements (47, 58, 69) match the target, and the target has no name, text, or row context to tell them apart, so no single one is clearly t"
     },
     {
       "variant": "16.0.1|none",
@@ -238,17 +239,16 @@
     {
       "variant": "16.0.1|none",
       "test": "sends customer feedback",
-      "status": "failed",
-      "heals": [],
-      "error": "Error: expect(locator).toContainText(expected) failed"
+      "status": "passed",
+      "heals": []
     },
     {
       "variant": "17.3.0|none",
       "test": "adds a product to the basket",
       "status": "passed-with-heal",
       "heals": [
-        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T3:llm(mock-llm) (1)",
-        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(mock-llm) (0.444)"
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T3:llm(claude-haiku-5-5) (0.85)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(claude-haiku-5-5) (0.85)"
       ]
     },
     {
@@ -256,35 +256,30 @@
       "test": "changes the password",
       "status": "passed-with-heal",
       "heals": [
-        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > div > mat-card > div > div:nth-of-type(1) via T3:llm(mock-llm) (0.926)"
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > div > mat-card > div > div:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.95)"
       ]
     },
     {
       "variant": "17.3.0|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-41-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T3:llm(mock-llm) (1)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T3:llm(mock-llm) (1)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T3] \"dlOneDay\" (#mat-radio-40-input) not found: LLM declined: Three radio inputs (51, 61, 71) match the target's tag and type equally well, and the target has no distinguishing name, text, or row context. Class differs (mat-radio-in"
     },
     {
       "variant": "17.3.0|none",
       "test": "files a complaint",
       "status": "passed-with-heal",
       "heals": [
-        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div > div:nth-of-type(1) via T3:llm(mock-llm) (0.941)"
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div > div:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.9)"
       ]
     },
     {
       "variant": "17.3.0|none",
       "test": "increases the quantity",
       "status": "failed",
-      "heals": [
-        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(1) via T3:llm(mock-llm) (1)"
-      ],
-      "error": "Error: [T3] \"bkQuantity\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span) not found: LLM declined: no semantically sim"
+      "heals": [],
+      "error": "Error: [T3] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: LLM declined: Two un"
     },
     {
       "variant": "17.3.0|none",
@@ -297,7 +292,7 @@
       "test": "registers a customer",
       "status": "passed-with-heal",
       "heals": [
-        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T3:llm(mock-llm) (0.971)"
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T3:llm(claude-haiku-5-5) (0.93)"
       ]
     },
     {
@@ -305,7 +300,7 @@
       "test": "rejects a wrong password",
       "status": "passed-with-heal",
       "heals": [
-        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T3:llm(mock-llm) (0.926)"
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.95)"
       ]
     },
     {
@@ -319,7 +314,7 @@
       "test": "removes an item",
       "status": "failed",
       "heals": [
-        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(1) via T3:llm(mock-llm) (0.833)"
+        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.7)"
       ],
       "error": "Error: expect(locator).toContainText(expected) failed"
     },
@@ -349,8 +344,8 @@
       "test": "adds a product to the basket",
       "status": "passed-with-heal",
       "heals": [
-        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T3:llm(mock-llm) (1)",
-        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(mock-llm) (0.444)"
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T3:llm(claude-haiku-5-5) (0.8)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(claude-haiku-5-5) (0.85)"
       ]
     },
     {
@@ -358,35 +353,30 @@
       "test": "changes the password",
       "status": "passed-with-heal",
       "heals": [
-        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > div > mat-card > div > div:nth-of-type(1) via T3:llm(mock-llm) (0.926)"
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > div > mat-card > div > div:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.95)"
       ]
     },
     {
       "variant": "18.0.0|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-41-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T3:llm(mock-llm) (1)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T3:llm(mock-llm) (1)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T3] \"dlOneDay\" (#mat-radio-40-input) not found: LLM declined: Three radio inputs (51, 61, 71) match the target's tag and role equally well, and the target has no name, text, or nearby label to tell them apart. The recorded class 'ma"
     },
     {
       "variant": "18.0.0|none",
       "test": "files a complaint",
       "status": "passed-with-heal",
       "heals": [
-        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div > div:nth-of-type(1) via T3:llm(mock-llm) (0.941)"
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div > div:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.93)"
       ]
     },
     {
       "variant": "18.0.0|none",
       "test": "increases the quantity",
       "status": "failed",
-      "heals": [
-        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(1) via T3:llm(mock-llm) (1)"
-      ],
-      "error": "Error: [T3] \"bkQuantity\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span) not found: LLM declined: no semantically sim"
+      "heals": [],
+      "error": "Error: [T3] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: LLM declined: Two un"
     },
     {
       "variant": "18.0.0|none",
@@ -399,7 +389,7 @@
       "test": "registers a customer",
       "status": "passed-with-heal",
       "heals": [
-        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T3:llm(mock-llm) (0.971)"
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T3:llm(claude-haiku-5-5) (0.96)"
       ]
     },
     {
@@ -407,7 +397,7 @@
       "test": "rejects a wrong password",
       "status": "passed-with-heal",
       "heals": [
-        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T3:llm(mock-llm) (0.926)"
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.95)"
       ]
     },
     {
@@ -421,7 +411,7 @@
       "test": "removes an item",
       "status": "failed",
       "heals": [
-        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(1) via T3:llm(mock-llm) (0.833)"
+        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.8)"
       ],
       "error": "Error: expect(locator).toContainText(expected) failed"
     },
@@ -451,8 +441,8 @@
       "test": "adds a product to the basket",
       "status": "passed-with-heal",
       "heals": [
-        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T3:llm(mock-llm) (1)",
-        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(mock-llm) (0.444)"
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div > div:nth-of-type(2) > button via T3:llm(claude-haiku-5-5) (0.95)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(claude-haiku-5-5) (0.9)"
       ]
     },
     {
@@ -460,35 +450,30 @@
       "test": "changes the password",
       "status": "passed-with-heal",
       "heals": [
-        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > section > mat-card > p:nth-of-type(1) via T3:llm(mock-llm) (0.704)"
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > section > mat-card > p:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.85)"
       ]
     },
     {
       "variant": "19.2.1|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-42-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T3:llm(mock-llm) (1)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T3:llm(mock-llm) (1)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T3] \"dlOneDay\" (#mat-radio-40-input) not found: LLM declined: Candidates 51, 61 and 71 are all radio inputs for the three delivery options, and the target's class (mat-radio-input) doesn't match any of them. Nothing on the page iden"
     },
     {
       "variant": "19.2.1|none",
       "test": "files a complaint",
       "status": "passed-with-heal",
       "heals": [
-        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > main > mat-card > section > p via T3:llm(mock-llm) (0.496)"
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > main > mat-card > section > p via T3:llm(claude-haiku-5-5) (0.8)"
       ]
     },
     {
       "variant": "19.2.1|none",
       "test": "increases the quantity",
       "status": "failed",
-      "heals": [
-        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(1) via T3:llm(mock-llm) (1)"
-      ],
-      "error": "Error: [T3] \"bkQuantity\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span) not found: LLM declined: no semantically sim"
+      "heals": [],
+      "error": "Error: [T3] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: LLM declined: Two un"
     },
     {
       "variant": "19.2.1|none",
@@ -501,7 +486,7 @@
       "test": "registers a customer",
       "status": "passed-with-heal",
       "heals": [
-        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T3:llm(mock-llm) (0.971)"
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > h1 via T3:llm(claude-haiku-5-5) (0.97)"
       ]
     },
     {
@@ -509,7 +494,7 @@
       "test": "rejects a wrong password",
       "status": "passed-with-heal",
       "heals": [
-        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T3:llm(mock-llm) (0.926)"
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div > div:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.97)"
       ]
     },
     {
@@ -522,10 +507,8 @@
       "variant": "19.2.1|none",
       "test": "removes an item",
       "status": "failed",
-      "heals": [
-        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(1) via T3:llm(mock-llm) (0.833)"
-      ],
-      "error": "Error: expect(locator).toContainText(expected) failed"
+      "heals": [],
+      "error": "Error: [T3] \"bkRemove\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button) not found: LLM declined: The target is an un"
     },
     {
       "variant": "19.2.1|none",
@@ -553,8 +536,8 @@
       "test": "adds a product to the basket",
       "status": "passed-with-heal",
       "heals": [
-        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T3:llm(mock-llm) (0.886)",
-        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(mock-llm) (0.444)"
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T3:llm(claude-haiku-5-5) (0.93)",
+        "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(2) via T3:llm(claude-haiku-5-5) (0.9)"
       ]
     },
     {
@@ -562,35 +545,30 @@
       "test": "changes the password",
       "status": "passed-with-heal",
       "heals": [
-        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > main > mat-card > p via T3:llm(mock-llm) (0.704)"
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > main > mat-card > p via T3:llm(claude-haiku-5-5) (0.88)"
       ]
     },
     {
       "variant": "20.5.0|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-43-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T3:llm(mock-llm) (1)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T3:llm(mock-llm) (1)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T3] \"dlOneDay\" (#mat-radio-40-input) not found: LLM declined: Three radio inputs (61, 71, 81) match the target's role and type, but the target's class mat-radio-input appears on none of them, and the baseline does not identify which"
     },
     {
       "variant": "20.5.0|none",
       "test": "files a complaint",
       "status": "passed-with-heal",
       "heals": [
-        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > main > mat-card > section > p via T3:llm(mock-llm) (0.496)"
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > main > mat-card > section > p via T3:llm(claude-haiku-5-5) (0.8)"
       ]
     },
     {
       "variant": "20.5.0|none",
       "test": "increases the quantity",
       "status": "failed",
-      "heals": [
-        "bkPlus: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > div > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(1) via T3:llm(mock-llm) (0.875)"
-      ],
-      "error": "Error: [T3] \"bkQuantity\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > span) not found: LLM declined: no semantically sim"
+      "heals": [],
+      "error": "Error: [T3] \"bkPlus\" (body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(3) > button:nth-of-type(2)) not found: LLM declined: Two un"
     },
     {
       "variant": "20.5.0|none",
@@ -603,8 +581,8 @@
       "test": "registers a customer",
       "status": "passed-with-heal",
       "heals": [
-        "regQuestion: #mat-select-0 -> #securityQuestionControl via T3:llm(mock-llm) (0.75)",
-        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > h1 via T3:llm(mock-llm) (0.952)"
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T3:llm(claude-haiku-5-5) (0.95)",
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > h1 via T3:llm(claude-haiku-5-5) (0.95)"
       ]
     },
     {
@@ -612,7 +590,7 @@
       "test": "rejects a wrong password",
       "status": "passed-with-heal",
       "heals": [
-        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > p via T3:llm(mock-llm) (0.694)"
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > p via T3:llm(claude-haiku-5-5) (0.93)"
       ]
     },
     {
@@ -626,7 +604,7 @@
       "test": "removes an item",
       "status": "failed",
       "heals": [
-        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(1) via T3:llm(mock-llm) (0.833)"
+        "bkRemove: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-basket > mat-card > app-purchase-basket > mat-table > mat-row > mat-cell:nth-of-type(5) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.6)"
       ],
       "error": "Error: expect(locator).toContainText(expected) failed"
     },
@@ -635,7 +613,7 @@
       "test": "saves a payment card",
       "status": "passed-with-heal",
       "heals": [
-        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > div > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) via T3:llm(mock-llm) (1)"
+        "cdSavedNumber: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-payment-methods > mat-card > div > app-payment-method > div > div:nth-of-type(1) > mat-table > mat-row > mat-cell:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.95)"
       ]
     },
     {
@@ -643,8 +621,8 @@
       "test": "saves an address",
       "status": "passed-with-heal",
       "heals": [
-        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T3:llm(mock-llm) (0.875)",
-        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T3:llm(mock-llm) (0.875)"
+        "adSavedName: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) via T3:llm(claude-haiku-5-5) (0.6)",
+        "adSavedCountry: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-saved-address > div > app-address > mat-card > mat-table > mat-row > mat-cell:nth-of-type(3) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-saved-address > main > app-address > mat-card > div:nth-of-type(1) > table > tbody > tr > td:nth-of-type(1) via T3:llm(claude-haiku-5-5) (0.6)"
       ]
     },
     {

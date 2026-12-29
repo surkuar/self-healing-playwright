@@ -76,8 +76,10 @@
     {
       "variant": "14.0.0|none",
       "test": "sends customer feedback",
-      "status": "passed",
-      "heals": []
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T1:text (0.8)"
+      ]
     },
     {
       "variant": "15.3.0|none",
@@ -238,8 +240,9 @@
     {
       "variant": "16.0.1|none",
       "test": "sends customer feedback",
-      "status": "passed",
-      "heals": []
+      "status": "failed",
+      "heals": [],
+      "error": "Error: expect(locator).toContainText(expected) failed"
     },
     {
       "variant": "17.3.0|none",
@@ -261,12 +264,9 @@
     {
       "variant": "17.3.0|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-41-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T1:role+name (0.9)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T1:role+name (0.9)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T4] \"dlOneDay\" (#mat-radio-40-input) not found; healer abstained: below threshold 0.75: similarity 0.63, LLM 0.30"
     },
     {
       "variant": "17.3.0|none",
@@ -361,12 +361,9 @@
     {
       "variant": "18.0.0|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-41-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T1:role+name (0.9)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T1:role+name (0.9)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T4] \"dlOneDay\" (#mat-radio-40-input) not found; healer abstained: below threshold 0.75: similarity 0.63, LLM 0.20"
     },
     {
       "variant": "18.0.0|none",
@@ -461,12 +458,9 @@
     {
       "variant": "19.2.1|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-42-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T1:role+name (0.9)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T1:role+name (0.9)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T4] \"dlOneDay\" (#mat-radio-40-input) not found; healer abstained: below threshold 0.75: similarity 0.63, LLM 0.30"
     },
     {
       "variant": "19.2.1|none",
@@ -561,12 +555,9 @@
     {
       "variant": "20.5.0|none",
       "test": "chooses a delivery speed",
-      "status": "passed-with-heal",
-      "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-43-input via T3:llm(mock-llm) (0.875)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T1:role+name (0.9)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T1:role+name (0.9)"
-      ]
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T4] \"dlOneDay\" (#mat-radio-40-input) not found; healer abstained: below threshold 0.75: similarity 0.63, LLM 0.30"
     },
     {
       "variant": "20.5.0|none",

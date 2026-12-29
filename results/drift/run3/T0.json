@@ -76,8 +76,9 @@
     {
       "variant": "14.0.0|none",
       "test": "sends customer feedback",
-      "status": "passed",
-      "heals": []
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T0] \"snack\" (#cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span) not found: healing disabled (T0)"
     },
     {
       "variant": "15.3.0|none",
@@ -236,7 +237,7 @@
       "test": "sends customer feedback",
       "status": "failed",
       "heals": [],
-      "error": "Error: expect(locator).toContainText(expected) failed"
+      "error": "Error: [T0] \"snack\" (#cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span) not found: healing disabled (T0)"
     },
     {
       "variant": "17.3.0|none",

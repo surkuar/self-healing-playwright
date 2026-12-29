@@ -13,12 +13,12 @@ A defect is masked when the test passes. The last column counts defects caught o
 | T0 no healing | 0/72 (0%) | 0/72 (0%) | 0/144 (0%) | 14 |
 | T1 identity only | 0/72 (0%) | 2/72 (3%) | 2/144 (1%) | 15 |
 | T2 similarity, no gate | 3/72 (4%) | 5/72 (7%) | 8/144 (6%) | 62 |
-| T3 rule-based LLM stand-in, no gate | 2/72 (3%) | 4/72 (6%) | 6/144 (4%) | 30 |
-| T4 gated, threshold 0.75 | 1/72 (1%) | 3/72 (4%) | 4/144 (3%) | 18 |
+| T3 claude-haiku-5-5, no gate | 0/72 (0%) | 1/72 (1%) | 1/144 (1%) | 18 |
+| T4 gated, threshold 0.75 | 1/72 (1%) | 2/72 (3%) | 3/144 (2%) | 18 |
 | T4 gated, threshold 0.3 | 3/72 (4%) | 5/72 (7%) | 8/144 (6%) | 20 |
-| T4 gated, threshold 0.5 | 3/72 (4%) | 4/72 (6%) | 7/144 (5%) | 18 |
-| T4 gated, threshold 0.6 | 2/72 (3%) | 3/72 (4%) | 5/144 (3%) | 18 |
-| T4 gated, threshold 0.9 | 1/72 (1%) | 2/72 (3%) | 3/144 (2%) | 17 |
+| T4 gated, threshold 0.5 | 3/72 (4%) | 3/72 (4%) | 6/144 (4%) | 18 |
+| T4 gated, threshold 0.6 | 1/72 (1%) | 3/72 (4%) | 4/144 (3%) | 18 |
+| T4 gated, threshold 0.9 | 0/72 (0%) | 2/72 (3%) | 2/144 (1%) | 16 |
 
 ## Real changes between releases
 
@@ -28,21 +28,21 @@ Repeats: 3. 13 tests recorded on v14.0.0, run on the 6 later releases (78 test r
 
 | Strategy | Clean repairs of broken tests | Wrong-element passes | Heals that picked the right element |
 | --- | --- | --- | --- |
-| T0 no healing | 0/140 (0%) | 0 | n/a |
-| T1 identity only | 41/140 (29%) | 3 | 60/66 (91%) |
-| T2 similarity, no gate | 107/140 (76%) | 3 | 159/165 (96%) |
-| T3 rule-based LLM stand-in, no gate | 81/140 (58%) | 3 | 122/152 (80%) |
-| T4 gated, threshold 0.75 | 71/140 (51%) | 3 | 124/130 (95%) |
+| T0 no healing | 0/142 (0%) | 0 | n/a |
+| T1 identity only | 42/142 (30%) | 3 | 59/65 (91%) |
+| T2 similarity, no gate | 109/142 (77%) | 3 | 165/171 (96%) |
+| T3 claude-haiku-5-5, no gate | 66/142 (46%) | 3 | 83/99 (84%) |
+| T4 gated, threshold 0.75 | 60/142 (42%) | 3 | 89/95 (94%) |
 
 Reference runs with known-good locators: 273 of 273 passed.
 
-On v14.0.0 itself, the recorded locators without healing failed 2 of 39 runs (run1: sends customer feedback; run2: sends customer feedback). Those are flaky runs, and the table above leaves v14.0.0 out.
+On v14.0.0 itself, the recorded locators without healing failed 3 of 39 runs (run1: sends customer feedback; run2: sends customer feedback; run3: sends customer feedback). Those are flaky runs, and the table above leaves v14.0.0 out.
 
 ### Broken tests by release, without healing
 
 | Release | Broken tests (all repeats) |
 | --- | --- |
-| v15.3.0 | 3/39 (8%) |
+| v15.3.0 | 5/39 (13%) |
 | v16.0.1 | 5/39 (13%) |
 | v17.3.0 | 33/39 (85%) |
 | v18.0.0 | 33/39 (85%) |
@@ -63,4 +63,3 @@ The recorded locator found an element, so no healer ran, but it was not the elem
 | v19.2.1 | saves a payment card | cdName | `#mat-input-1` | 3 of 3 |
 | v20.5.0 | saves an address | adCountry | `#mat-input-1` | 3 of 3 |
 | v20.5.0 | saves an address | adName | `#mat-input-2` | 3 of 3 |
-| v14.0.0 | sends customer feedback | snack | `#cdk-overlay-0 > snack-bar-container > div:nth-of-type(1)...` | 1 of 3 |
