@@ -107,6 +107,9 @@ export const test = base.extend<Options & { app: App }>({
     await context.addCookies(['welcomebanner_status', 'cookieconsent_status'].map((name) => ({ name, value: 'dismiss', url: baseURL! })));
     await context.addCookies([{ name: 'language', value: 'en', url: baseURL! }]);
     await page.addInitScript(IN_PAGE_SCRIPT);
+    // Older releases load scripts from a public CDN. A slow reply there holds up the page and looks like a broken test.
+    const own = new URL(baseURL!).hostname;
+    await context.route((url) => url.hostname !== own, (r) => r.abort());
     if (defect === 'api') {
       const a = API[info.title];
       await page.route(a.url, (r) => r.request().method() === a.method ? r.fulfill({ status: 500, body: 'injected failure' }) : r.fallback());

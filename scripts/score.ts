@@ -8,13 +8,13 @@ import { join, resolve } from 'node:path';
 const R = resolve(__dirname, '..', 'results');
 type Row = { variant: string; test: string; status: string; error?: string };
 type Res = { release: string; defect: string; test: string; key: string; purpose: string; css: string; how: string; correct: boolean | 'host' | null; visible: boolean; got: string };
-/** A run in which an app was down would look like "defect caught", so refuse to score it. */
-const DOWN = /SETUP:|ECONNREFUSED|ECONNRESET|ERR_CONNECTION|socket hang up|browserType.launch/;
+/** A run in which an app was down or a page did not load would look like "defect caught", so refuse to score it. */
+const DOWN = /SETUP:|ECONNREFUSED|ECONNRESET|ERR_CONNECTION|socket hang up|browserType\.launch|page\.goto: |page\.waitForLoadState: /;
 const LLM = /LLM_ERROR/;
 const rows = (d: string, n: string): Row[] => {
   const all: Row[] = JSON.parse(readFileSync(join(R, d, `${n}.json`), 'utf8')).rows;
   const bad = all.filter((r) => DOWN.test(r.error ?? ''));
-  if (bad.length) throw new Error(`${d}/${n}.json: ${bad.length} runs failed because an app was down (first: ${bad[0].variant}, ${bad[0].test}). Run it again.`);
+  if (bad.length) throw new Error(`${d}/${n}.json: ${bad.length} runs failed because an app was down or a page did not load (first: ${bad[0].variant}, ${bad[0].test}). Run it again.`);
   const llm = all.filter((r) => LLM.test(r.error ?? ''));
   if (llm.length) throw new Error(`${d}/${n}.json: ${llm.length} runs failed because the call to Claude failed (first: ${llm[0].error?.slice(0, 200)}). Run it again.`);
   return all;
