@@ -202,6 +202,7 @@ MIT, see `LICENSE`. OWASP Juice Shop is a separate project with its own MIT lice
 
 ## Change log
 
+- December 29, 2026: the tests now block requests to outside sites. Juice Shop v14.0.0 loads scripts from a public CDN, and a slow reply made pages time out. `npm run score` also refuses runs in which a page did not load. The published results are unchanged and contain no such timeouts.
 - December 28, 2026: added the MIT license.
 - December 28, 2026: added CI and security checks. The feedback test now solves the CAPTCHA with a small parser in place of `eval`. The published results came from the earlier version.
 - December 29, 2026: fixed the call to Claude, which current models rejected. It now uses the Anthropic SDK. Added `npm run llm:check`, token logs and a scoring check for failed calls. The published results are unchanged.
