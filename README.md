@@ -2,7 +2,7 @@
 
 This experiment supplies data for the InfoQ article on self-healing tests. It records Playwright locators on one release of a real open-source Angular app, runs the same tests on later releases, and checks whether each healing strategy repairs the test correctly or hides a problem.
 
-Last updated: December 28, 2026.
+Last updated: December 30, 2026.
 
 ## The GitHub project under test
 
@@ -16,7 +16,7 @@ Last updated: December 28, 2026.
 | Later releases | v15.3.0, v16.0.1, v17.3.0, v18.0.0, v19.2.1, v20.5.0 |
 | App changes made by us | None to its source. Defects are injected in the browser while a test runs. |
 
-Our runs used the packaged Linux builds from the project's GitHub releases page. `docker-compose.yml` uses the project's own Docker images of the same versions. CI runs the 13 tests with known-good locators on those images, and all 91 runs pass. The published healing results come from the packaged builds.
+The published results were recorded on December 29, 2026, on a Windows PC, with Playwright 1.66.1 and Claude Haiku 5.5 at low effort. The seven releases ran in Docker from `docker-compose.yml`, which uses the project's own images. CI also runs the 13 tests with known-good locators on those images, and all 91 runs pass.
 
 Every release runs on its own port:
 
@@ -30,7 +30,7 @@ Every release runs on its own port:
 | v19.2.1 | http://127.0.0.1:4106 |
 | v20.5.0 | http://127.0.0.1:4107 |
 
-The healing code in `src/healing/` comes from Suresh's `selfheal-lab` pilot. Only the call to Claude in `llm.ts` has changed since the published results.
+The healing code in `src/healing/` comes from Suresh's `selfheal-lab` pilot. Only the call to Claude in `llm.ts` has changed.
 
 ## Run it locally
 
@@ -73,12 +73,13 @@ Keep Juice Shop on your own machine. It is insecure on purpose, and `docker-comp
 
 ### Use a real LLM
 
-The published results had no API key, so T3 and the last step of T4 used the pilot's rule-based stand-in (`mock-llm`). With `ANTHROPIC_API_KEY` set, both call Claude. The client has been tested against a local fake server, not yet against the real API. The healing code has no Gemini or OpenAI client.
+With `ANTHROPIC_API_KEY` set, T3 and the last step of T4 call Claude. Without a key they use the pilot's rule-based stand-in (`mock-llm`). The published results used `claude-haiku-5-5`: 625 calls, 4.26 million input tokens and 0.18 million output tokens, about $0.52 at list prices. The healing code has no Gemini or OpenAI client.
 
 In PowerShell, this asks for the key without showing it and keeps it only in that window:
 
 ```
 $env:ANTHROPIC_API_KEY = [Net.NetworkCredential]::new('', (Read-Host "API key" -AsSecureString)).Password
+$env:HEAL_LLM_MODEL = "claude-haiku-5-5"
 npm run llm:check
 ```
 
@@ -130,7 +131,7 @@ A script recorded the locators from v14.0.0: the element's id if it has one, oth
 | T0 | Fails the test |
 | T1 | Tries test ID, then role and name, then exact text, and needs a unique match |
 | T2 | Takes the most similar element, however low the score |
-| T3 | Lets the LLM (here the stand-in) choose from the elements on the page |
+| T3 | Lets Claude choose from the elements on the page, or answer that none matches |
 | T4 | Tries T1 first. Assertion targets stop there. Action targets may use T2, then T3, at 0.75 confidence or higher. |
 
 The defect run covers v14.0.0 and v20.5.0. For each release it removes each of the 61 elements in turn, and makes each of the 13 tests' main API call return HTTP 500. That gives 148 cases in `experiment/defect-cases.json`. A case counts only if the test fails on it with known-good locators; 144 do.
@@ -143,19 +144,21 @@ Full tables are in `results/summary.md`. All 273 control runs passed. The first 
 
 | Strategy | Clean repairs of broken tests | Heals that picked the right element | Defects masked |
 | --- | --- | --- | --- |
-| T0 no healing | 0 of 140 | none | 0 of 144 |
-| T1 identity only | 41 of 140 (29%) | 60 of 66 | 2 of 144 |
-| T2 similarity, no gate | 107 of 140 (76%) | 159 of 165 | 8 of 144 |
-| T3 rule-based stand-in, no gate | 81 of 140 (58%) | 122 of 152 | 6 of 144 |
-| T4 gated, 0.75 | 71 of 140 (51%) | 124 of 130 | 4 of 144 |
+| T0 no healing | 0 of 142 | none | 0 of 144 |
+| T1 identity only | 42 of 142 (30%) | 59 of 65 | 2 of 144 |
+| T2 similarity, no gate | 109 of 142 (77%) | 165 of 171 | 8 of 144 |
+| T3 Claude Haiku 5.5, no gate | 66 of 142 (46%) | 83 of 99 | 1 of 144 |
+| T4 gated, 0.75 | 60 of 142 (42%) | 89 of 95 | 3 of 144 |
 
-The gated pipeline did mask defects here. It masked none of 5 in the pilot. Two of the four came from the delivery page: with "One Day Delivery" removed, the healer selected another speed and the test passed. At a threshold of 0.9 the pipeline still masked 3 of 144.
+Haiku without a gate masked fewer defects than the gated pipeline, 1 against 3. Those counts are too small to rank the two. Haiku often answered that no element matched: it declined 31 of 130 lookups after real changes and 111 of 131 with injected defects.
 
-The other two came from the address form on v20.5.0, which shows a failure no healing gate sees. In v14.0.0, `#mat-input-1` is Country and `#mat-input-2` is Name. In v20.5.0 the two fields have swapped places, so the old ids still match, but each matches the other field. No healer runs. The test saves "Norway" as the name and "Pat Tester" as the country. T1's exact-text rule then finds both values in the wrong columns, and the test passes with a heal. This happened in all three repeats under every healing strategy, with no defect injected.
+One of the pipeline's three came from the delivery page on v14.0.0. With "One Day Delivery" removed, the similarity step was confident enough to pick another speed, so Claude was never asked, and the test passed. A threshold of 0.9 stopped that one and left 2 of 144.
+
+The other two came from the address form on v20.5.0, which shows a failure no healing gate sees. In v14.0.0, `#mat-input-1` is Country and `#mat-input-2` is Name. In v20.5.0 the two fields have swapped places, so the old ids still match, but each matches the other field. No healer runs. The test saves "Norway" as the name and "Pat Tester" as the country. The healer then finds both values in the wrong columns, and the test passes with a heal. This happened in all three repeats under every healing strategy, with no defect injected.
 
 The wording of the assertion mattered as well. Under T2, 62 defects were caught only because the assertion compared text. With `toBeVisible()`, those assertions would have passed.
 
-On v14.0.0 itself, the feedback test failed in 2 of 3 repeats without healing, because the recorded path to the confirmation message is unstable.
+On v14.0.0 itself, the feedback test failed in all 3 repeats without healing, because the recorded path to the confirmation message is unstable.
 
 ## Checks on GitHub
 
@@ -172,11 +175,12 @@ Run the first four checks locally with `npm run typecheck`, `npm run lint`, `npm
 
 ## Limits
 
-- The v14.0.0 server crashed once during our runs. We discarded the affected v14.0.0 results and ran them again. `npm run score` now refuses files recorded while an app was down, and Docker restarts the app.
+- REF, T0 and T1 of the first repeat were run again, because other tests had been using the same apps. T1 was then run a second time. Restarting the apps had reset their data, so a new complaint got the same number as in the recorded text, and T1's exact-text rule repaired that test by coincidence. That run gave T1 45 clean repairs in total. The published run gave 42, and the original run 43 of 143.
+- `npm run score` refuses files recorded while an app was down, a page did not load or a call to Claude failed.
 - This is one app. The breakages in v17 to v20 mostly come from the same change, so they are not independent samples.
 - The defects are injected. The changes between releases are real.
 - The locators are recorded ids and CSS paths. A suite built on roles or test IDs would break less often.
-- The T3 and T4 numbers come from a rule-based stand-in and say nothing about how a real LLM would do.
+- The LLM numbers are for one small model at low effort. Another model may do better or worse.
 - The pilot's threshold of 0.75 was kept and not tuned for this app.
 
 ## Files
@@ -202,6 +206,7 @@ MIT, see `LICENSE`. OWASP Juice Shop is a separate project with its own MIT lice
 
 ## Change log
 
+- December 30, 2026: replaced the results with a full rerun that uses Claude Haiku 5.5. The earlier results, recorded with the rule-based stand-in, are in the git history at commit `e1159dd`. There T3 masked 6 of 144 defects and T4 masked 4.
 - December 29, 2026: the tests now block requests to outside sites. Juice Shop v14.0.0 loads scripts from a public CDN, and a slow reply made pages time out. `npm run score` also refuses runs in which a page did not load. The published results are unchanged and contain no such timeouts.
 - December 28, 2026: added the MIT license.
 - December 28, 2026: added CI and security checks. The feedback test now solves the CAPTCHA with a small parser in place of `eval`. The published results came from the earlier version.
