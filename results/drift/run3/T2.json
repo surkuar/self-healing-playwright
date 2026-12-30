@@ -78,7 +78,7 @@
       "test": "sends customer feedback",
       "status": "passed-with-heal",
       "heals": [
-        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T2:similarity (0.979)"
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T2:similarity (0.985)"
       ]
     },
     {
@@ -158,9 +158,10 @@
     {
       "variant": "15.3.0|none",
       "test": "sends customer feedback",
-      "status": "failed",
-      "heals": [],
-      "error": "Error: expect(locator).toContainText(expected) failed"
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T2:similarity (0.985)"
+      ]
     },
     {
       "variant": "16.0.1|none",
@@ -241,7 +242,7 @@
       "test": "sends customer feedback",
       "status": "passed-with-heal",
       "heals": [
-        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T2:similarity (0.979)"
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T2:similarity (0.985)"
       ]
     },
     {
@@ -552,7 +553,7 @@
       "test": "adds a product to the basket",
       "status": "passed-with-heal",
       "heals": [
-        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T2:similarity (0.761)",
+        "addToBasket: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-search-result > div > div > div:nth-of-type(2) > mat-grid-list > div > mat-grid-tile > div > mat-card > div:nth-of-type(2) > button -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-search-result > main > div:nth-of-type(2) > app-product > mat-card > article > footer > button via T2:similarity (0.762)",
         "basketCount: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > button:nth-of-type(4) > span:nth-of-type(1) > span:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-navbar > mat-toolbar > mat-toolbar-row > div:nth-of-type(2) > button:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(2) via T2:similarity (0.633)"
       ]
     },
@@ -561,7 +562,7 @@
       "test": "changes the password",
       "status": "passed-with-heal",
       "heals": [
-        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > main > mat-card > p via T2:similarity (0.651)"
+        "pwConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-privacy-security > mat-sidenav-container > mat-sidenav-content > app-change-password > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-privacy-security > app-change-password > main > mat-card > p via T2:similarity (0.643)"
       ]
     },
     {
@@ -569,9 +570,9 @@
       "test": "chooses a delivery speed",
       "status": "passed-with-heal",
       "heals": [
-        "dlOneDay: #mat-radio-40-input -> #mat-radio-43-input via T2:similarity (0.623)",
-        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T2:similarity (0.928)",
-        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T2:similarity (0.986)"
+        "dlOneDay: #mat-radio-40-input -> #mat-radio-43-input via T2:similarity (0.626)",
+        "dlContinue: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div:nth-of-type(4) > button:nth-of-type(2) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-delivery-method > mat-card > div > div:nth-of-type(4) > button:nth-of-type(2) via T2:similarity (0.932)",
+        "payHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-payment > mat-card > div > app-payment-method > div > h1 via T2:similarity (0.989)"
       ]
     },
     {
@@ -579,7 +580,7 @@
       "test": "files a complaint",
       "status": "passed-with-heal",
       "heals": [
-        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > main > mat-card > section > p via T2:similarity (0.494)"
+        "cpConfirmation: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-complaint > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-complaint > main > mat-card > section > p via T2:similarity (0.486)"
       ]
     },
     {
@@ -602,8 +603,8 @@
       "test": "registers a customer",
       "status": "passed-with-heal",
       "heals": [
-        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.487)",
-        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > h1 via T2:similarity (0.932)"
+        "regQuestion: #mat-select-0 -> #securityQuestionControl via T2:similarity (0.491)",
+        "loginHeading: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > h1 -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > h1 via T2:similarity (0.935)"
       ]
     },
     {
@@ -611,7 +612,7 @@
       "test": "rejects a wrong password",
       "status": "passed-with-heal",
       "heals": [
-        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > p via T2:similarity (0.598)"
+        "loginError: body > app-root > div > mat-sidenav-container > mat-sidenav-content > app-login > div > mat-card > div:nth-of-type(1) -> body > app-root > mat-sidenav-container > mat-sidenav-content > app-login > main > mat-card > p via T2:similarity (0.59)"
       ]
     },
     {

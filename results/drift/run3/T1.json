@@ -76,171 +76,171 @@
     {
       "variant": "14.0.0|none",
       "test": "sends customer feedback",
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "15.3.0|none",
+      "test": "sends customer feedback",
+      "status": "passed-with-heal",
+      "heals": [
+        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T1:text (0.8)"
+      ]
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "adds a product to the basket",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "changes the password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "chooses a delivery speed",
+      "status": "failed",
+      "heals": [],
+      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "files a complaint",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "increases the quantity",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "logs in",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "registers a customer",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects a wrong password",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "rejects an invalid coupon",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "removes an item",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves a payment card",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "saves an address",
+      "status": "passed",
+      "heals": []
+    },
+    {
+      "variant": "16.0.1|none",
+      "test": "sends customer feedback",
       "status": "failed",
       "heals": [],
       "error": "Error: expect(locator).toContainText(expected) failed"
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "adds a product to the basket",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "changes the password",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "chooses a delivery speed",
-      "status": "failed",
-      "heals": [],
-      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "files a complaint",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "increases the quantity",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "logs in",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "registers a customer",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "rejects a wrong password",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "rejects an invalid coupon",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "removes an item",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "saves a payment card",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "saves an address",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "15.3.0|none",
-      "test": "sends customer feedback",
-      "status": "passed-with-heal",
-      "heals": [
-        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T1:text (0.8)"
-      ]
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "adds a product to the basket",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "changes the password",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "chooses a delivery speed",
-      "status": "failed",
-      "heals": [],
-      "error": "Error: [T1] \"dlOneDay\" (#mat-radio-40-input) not found: no unique identity-preserving match"
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "files a complaint",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "increases the quantity",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "logs in",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "registers a customer",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "rejects a wrong password",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "rejects an invalid coupon",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "removes an item",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "saves a payment card",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "saves an address",
-      "status": "passed",
-      "heals": []
-    },
-    {
-      "variant": "16.0.1|none",
-      "test": "sends customer feedback",
-      "status": "passed-with-heal",
-      "heals": [
-        "snack: #cdk-overlay-0 > snack-bar-container > div:nth-of-type(1) > simple-snack-bar > span -> #cdk-overlay-0 > snack-bar-container > div > div > simple-snack-bar > span via T1:text (0.8)"
-      ]
     },
     {
       "variant": "17.3.0|none",
